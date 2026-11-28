@@ -7,12 +7,13 @@
 body {
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   margin: 0;
   background-color: hsl(212, 45%, 89%);
   font-family: 'Outfit', sans-serif;
-  padding: 1.5rem;
+  padding: 1rem 1rem 2.5rem;
 }
 
 /* 3. QR code card */
@@ -21,20 +22,20 @@ body {
   flex-direction: column;
   gap: 0.5rem;
   text-align: center;
+  width: 100%;
   max-width: 320px;
   margin: 0 auto;
   padding: 1rem;
   border-radius: 1rem;
   background-color: hsl(0, 0%, 100%);
-  box-shadow: 0 10px 20px -5px hsl(228, 45%, 44%, 0.2);
-  max-width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
 }
 .code img {
   width: 100%;
   display: block;
   border-radius: 0.625rem;
 }
-.code h2 {
+.code h1 {
   color: hsl(218, 44%, 22%);
   font-size: 1.375rem;
   font-weight: 700;
@@ -53,8 +54,8 @@ body {
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
+  margin-top: 1rem;
 }
-
 .attribution a {
   color: hsl(228, 45%, 44%);
 }
